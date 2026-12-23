@@ -26,8 +26,8 @@
     "webpack-dev-server": "^5.2.4"
   },
   "dependencies": {
-    "@blockly/plugin-typed-variable-modal": "^9.0.9",
-    "blockly": "^12.5.1",
+    "@blockly/plugin-typed-variable-modal": "^13.5.1",
+    "blockly": "^13.5.1",
     "fs": "^0.0.1-security",
     "marked": "^18.0.4",
     "split.js": "^1.6.5"
